@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">GhostSnap Overlay</string>
+
+    <!-- Notifications -->
+    <string name="channel_overlay_name">Floating Overlay</string>
+    <string name="channel_overlay_desc">Keeps your floating image overlay active across apps</string>
+    <string name="channel_capture_name">Composite Screen Capture</string>
+    <string name="channel_capture_desc">Active while MediaProjection composite capture is armed</string>
+    <string name="notif_overlay_title">GhostSnap Overlay Active</string>
+    <string name="notif_overlay_visible">Overlay visible • Tap controls to adjust or hide</string>
+    <string name="notif_overlay_hidden">Overlay hidden • Tap Show to reveal</string>
+    <string name="notif_action_show">Show</string>
+    <string name="notif_action_hide">Hide</string>
+    <string name="notif_action_stop">Stop</string>
+    <string name="notif_capture_title">Composite Capture Ready</string>
+    <string name="notif_capture_text">Switch to Snapchat and tap Snap on the floating bar</string>
+
+    <!-- Accessibility & UI Labels -->
+    <string name="cd_app_logo">GhostSnap Overlay logo</string>
+    <string name="cd_overlay_preview">Selected overlay image preview</string>
+    <string name="cd_floating_hud_drag">Drag floating controls</string>
+    <string name="cd_floating_toggle_visibility">Toggle overlay visibility</string>
+    <string name="cd_floating_toggle_lock">Toggle overlay position lock</string>
+    <string name="cd_floating_capture">Capture composite screenshot</string>
+    <string name="cd_floating_open_app">Open GhostSnap Overlay</string>
+    <string name="cd_floating_stop">Stop floating overlay</string>
+</resources>

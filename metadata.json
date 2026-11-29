@@ -1,0 +1,6 @@
+{
+  "name": "GhostSnap Overlay",
+  "description": "Floating image overlay utility for positioning translucent reference images above camera and social apps with gesture controls and optional composite screen capture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
